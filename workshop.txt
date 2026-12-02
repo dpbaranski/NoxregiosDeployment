@@ -1,0 +1,6 @@
+version=1
+id=3549009037
+title=Noxregio's Deployment
+description=Want to jump into military action with your friends quickly and without much preparation? Don't want to spend a lot of time preparing skills and items? Then this is the right mod for you. Adds occupations to the list that start with high skill levels and appropriate equipment.
+tags=Build 42;Military;Multiplayer
+visibility=public

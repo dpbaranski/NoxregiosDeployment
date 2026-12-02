@@ -1,0 +1,46 @@
+module NoxregioDeployment
+{
+    character_profession_definition NoxregioDeployment:combatmechanic
+    {
+        CharacterProfession = NoxregioDeployment:combatmechanic,
+        Cost = 0,
+        UIName = UI_profession_combatmechanic,
+        UIDescription = UI_profession_combatmechanic_desc,
+        IconPathName = prof_combatmechanic,
+        GrantedTraits = Desensitized,
+        XPBoosts = Aiming=7;Reloading=7;Sprinting=5;Nimble=5;Maintenance=7;SmallBlade=7;Mechanics=4;MetalWelding=4;Electricity=2,
+    }
+
+    character_profession_definition NoxregioDeployment:combatmedic
+    {
+        CharacterProfession = NoxregioDeployment:combatmedic,
+        Cost = 0,
+        UIName = UI_profession_combatmedic,
+        UIDescription = UI_profession_combatmedic_desc,
+        IconPathName = prof_combatmedic,
+        GrantedTraits = Desensitized,
+        XPBoosts = Aiming=7;Reloading=7;Sprinting=5;Nimble=5;Maintenance=7;SmallBlade=7;Doctor=8;PlantScavenging=2,
+    }
+
+    character_profession_definition NoxregioDeployment:combatpioneer
+    {
+        CharacterProfession = NoxregioDeployment:combatpioneer,
+        Cost = 0,
+        UIName = UI_profession_combatpioneer,
+        UIDescription = UI_profession_combatpioneer_desc,
+        IconPathName = prof_combatpioneer,
+        GrantedTraits = Desensitized,
+        XPBoosts = Aiming=7;Reloading=7;Sprinting=5;Nimble=5;Maintenance=7;SmallBlade=7;Woodwork=8;Electricity=2,
+    }
+
+    character_profession_definition NoxregioDeployment:combatscout
+    {
+        CharacterProfession = NoxregioDeployment:combatscout,
+        Cost = 0,
+        UIName = UI_profession_combatscout,
+        UIDescription = UI_profession_combatscout_desc,
+        IconPathName = prof_combatscout,
+        GrantedTraits = Desensitized,
+        XPBoosts = Aiming=7;Reloading=7;Sprinting=5;Nimble=5;Maintenance=7;SmallBlade=7;Sneak=4;Lightfoot=4;PlantScavenging=2,
+    }
+}

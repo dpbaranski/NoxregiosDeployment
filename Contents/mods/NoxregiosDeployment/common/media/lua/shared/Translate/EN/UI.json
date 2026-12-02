@@ -1,0 +1,10 @@
+{
+	"UI_profession_combatmechanic": "Combat Mechanic",
+	"UI_profession_combatmechanic_desc": "The person who looks after the machines.",
+	"UI_profession_combatmedic": "Combat Medic",
+	"UI_profession_combatmedic_desc": "The one that handles first aid.",
+	"UI_profession_combatpioneer": "Combat Pioneer",
+	"UI_profession_combatpioneer_desc": "The one that makes paths where are none.",
+	"UI_profession_combatscout": "Combat Scout",
+	"UI_profession_combatscout_desc": "The one who looks far ahead and spots targets."
+}
